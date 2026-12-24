@@ -7820,4 +7820,24 @@ This is a singleplayer mod. The "teamwork" refers to in-game events.</Descriptio
             <Author>tickylolokaka</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>Mythical Infinity Boss</Name>
+        <Description>A new harder version of INFINITY.</Description>
+        <Version>3.0.0</Version>
+        <Link SHA256="sha256:fc097f8b62ea8a67c62d702c1753ecd5946d08ee85ea7c979d5b6cead165ccc3">
+	     <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY/releases/download/3.0.0/MYTHICAL.INFINITY.dll]]>
+        </Link>
+        <Dependencies>
+            <Dependency>Vasi</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY]]>
+        </Repository>
+        <Tags>
+            <Tag>Boss</Tag>
+        </Tags>
+        <Authors>
+            <Author>Rotaelis</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
